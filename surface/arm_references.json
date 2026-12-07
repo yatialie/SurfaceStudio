@@ -1,0 +1,38 @@
+[
+  {
+    "reference": "Cesium Man",
+    "sha256": "b7001eaeea8254bd44773bcd247e78696d94169388fbb2a1800fc69434e777d9",
+    "handVertices": 59,
+    "elbowFraction": 0.400529,
+    "wristFraction": 0.711328,
+    "segmentRatio": [
+      0.400529,
+      0.310798,
+      0.288672
+    ]
+  },
+  {
+    "reference": "Samba Dancing",
+    "sha256": "b9003ee562c87bf03051c3a502411b0808d3513f1d74a2011f7530d9f067069f",
+    "handVertices": 5214,
+    "elbowFraction": 0.3517,
+    "wristFraction": 0.706092,
+    "segmentRatio": [
+      0.3517,
+      0.354392,
+      0.293908
+    ]
+  },
+  {
+    "reference": "RobotExpressive",
+    "sha256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+    "handVertices": 346,
+    "elbowFraction": 0.235052,
+    "wristFraction": 0.72433,
+    "segmentRatio": [
+      0.235052,
+      0.489278,
+      0.27567
+    ]
+  }
+]

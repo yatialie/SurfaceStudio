@@ -1,0 +1,29 @@
+surface 1
+# Only the longitudinal direction and front direction are supplied.
+let axis = [0,0,1]
+let outward = [1,0,0]
+let span = extent(model, axis)
+let height = span[0] + (span[1] - span[0]) * 7 / 12
+let cut = section(model, axis, height)
+assert count(curves(cut)) == 3
+for c in curves(cut)
+    let layer = component_at(model, c.seedFace)
+    let facts = topology(layer)
+    assert facts.annulus == c.closed
+    emit facts
+    emit c
+end
+# Identify the outer closed layer by actual cross-section containment.
+let evidence = nesting(cut)
+assert count(evidence.relations) == 1
+let pair = evidence.relations[0]
+let outer = component_at(model, curve(cut, pair.outer).seedFace)
+let lining = component_at(model, curve(cut, pair.inner).seedFace)
+assert topology(outer).annulus and topology(lining).annulus
+emit evidence
+let winding = auto_spiral(outer, axis, outward, 1)
+assert winding.status == "ok"
+record dragon = route(winding)
+record sleeveUV = chart(winding)
+record shoulderMark = at_uv(winding, 0.2, 0.2)
+emit winding

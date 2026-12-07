@@ -1,0 +1,4 @@
+Water Bottle by Microsoft, distributed by Khronos Group under CC0 1.0 Universal.
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/WaterBottle
+https://creativecommons.org/publicdomain/zero/1.0/
+Surface Studio applied the source node transform, removed original textures and UVs, and created the Tide Atlas print, new PBR materials and UVs. Original model and generated concept have distinct provenance.

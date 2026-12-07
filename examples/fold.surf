@@ -1,0 +1,16 @@
+surface 1
+unit mm
+vertex A = [0, 0, 0]
+vertex B = [10, 0, 0]
+vertex C = [0, 10, 0]
+vertex D = [0, 0, 10]
+edge AB = A -> B
+edge BC = B -> C
+edge CA = C -> A
+edge AD = A -> D
+edge DB = D -> B
+face F0 = [+AB, +BC, +CA]
+face F1 = [-AB, +AD, +DB]
+assert across(model, F0, 0).faces[0] == F1
+record foldPoint = anchor(model, F0, [0.7, 0.3, 0])
+emit foldPoint

@@ -1,0 +1,13 @@
+.venv/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+build/
+dist/
+output/
+.env
+.env.*
+/examples/Bindery-*.surfasset
+/examples/Espresso-Used-060.surfasset
+/examples/Espresso-Wiped-070.surfasset

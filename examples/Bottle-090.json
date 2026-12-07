@@ -1,0 +1,518 @@
+{
+  "resolution": 4096,
+  "gutter": 16,
+  "targetSize": 1024,
+  "featureMm": 0.9,
+  "minTexels": 2.65,
+  "masterPixelsPerMm": 17,
+  "protect": true,
+  "minTextIoU": 0.78,
+  "maxColorMAE": 13,
+  "finishes": [
+    {
+      "name": "Navy enamel",
+      "family": "coating",
+      "color": "#182D44",
+      "roughness": 0.4,
+      "texture": "pebbled",
+      "scale_mm": 0.9,
+      "relief_mm": 0.009,
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Cap",
+      "family": "polymer",
+      "color": "#1B2B45",
+      "roughness": 0.47,
+      "texture": "pebbled",
+      "scale_mm": 0.84,
+      "relief_mm": 0.014,
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Sea green boot",
+      "family": "rubber",
+      "color": "#265F5F",
+      "roughness": 0.65,
+      "texture": "pebbled",
+      "scale_mm": 0.95,
+      "relief_mm": 0.023,
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Rim",
+      "family": "coating",
+      "color": "#357C79",
+      "roughness": 0.36,
+      "texture": "smooth",
+      "scale_mm": 1.0,
+      "relief_mm": 0.0,
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "default": "Navy enamel",
+  "bindings": [
+    {
+      "part": "Cap crown",
+      "material": "Cap"
+    },
+    {
+      "part": "Cap collar",
+      "material": "Cap"
+    },
+    {
+      "part": "Protective sleeve",
+      "material": "Sea green boot"
+    },
+    {
+      "part": "Boot rim",
+      "material": "Rim"
+    },
+    {
+      "part": "Base",
+      "material": "Sea green boot"
+    }
+  ],
+  "prints": [
+    {
+      "name": "Tide chart",
+      "mode": "cylinder",
+      "part": "Bottle",
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "originMm": [
+        0,
+        0,
+        0
+      ],
+      "radiusMm": 50,
+      "bottomMm": -31.1,
+      "heightMm": 71.7,
+      "artSource": "Tidal wave plate",
+      "inkRoughness": 0.43,
+      "text": [
+        {
+          "text": "潮汐",
+          "xMm": 157.08,
+          "topMm": 10.0,
+          "sizeMm": 23,
+          "font": "serif",
+          "align": "center",
+          "color": "#F6E5BC",
+          "strokeMm": 0.26
+        },
+        {
+          "text": "T I D E   A T L A S",
+          "xMm": 157.08,
+          "topMm": 34.2,
+          "sizeMm": 5.3,
+          "font": "bold",
+          "align": "center",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "海岸观测系列",
+          "xMm": 137.08,
+          "topMm": 43,
+          "sizeMm": 3.8,
+          "font": "bold",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "│ 01",
+          "xMm": 165.08,
+          "topMm": 42.7,
+          "sizeMm": 4.0,
+          "font": "bold",
+          "align": "left",
+          "color": "#EB7957",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "110°E",
+          "xMm": 0.0,
+          "topMm": 1,
+          "sizeMm": 2.6,
+          "font": "mono",
+          "align": "center",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "112°E",
+          "xMm": 26.18,
+          "topMm": 1,
+          "sizeMm": 2.6,
+          "font": "mono",
+          "align": "center",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "114°E",
+          "xMm": 52.36,
+          "topMm": 1,
+          "sizeMm": 2.6,
+          "font": "mono",
+          "align": "center",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "116°E",
+          "xMm": 78.54,
+          "topMm": 1,
+          "sizeMm": 2.6,
+          "font": "mono",
+          "align": "center",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "118°E",
+          "xMm": 104.72,
+          "topMm": 1,
+          "sizeMm": 2.6,
+          "font": "mono",
+          "align": "center",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "120°E",
+          "xMm": 130.9,
+          "topMm": 1,
+          "sizeMm": 2.6,
+          "font": "mono",
+          "align": "center",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "122°E",
+          "xMm": 157.08,
+          "topMm": 1,
+          "sizeMm": 2.6,
+          "font": "mono",
+          "align": "center",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "124°E",
+          "xMm": 183.26,
+          "topMm": 1,
+          "sizeMm": 2.6,
+          "font": "mono",
+          "align": "center",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "126°E",
+          "xMm": 209.44,
+          "topMm": 1,
+          "sizeMm": 2.6,
+          "font": "mono",
+          "align": "center",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "128°E",
+          "xMm": 235.619,
+          "topMm": 1,
+          "sizeMm": 2.6,
+          "font": "mono",
+          "align": "center",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "130°E",
+          "xMm": 261.799,
+          "topMm": 1,
+          "sizeMm": 2.6,
+          "font": "mono",
+          "align": "center",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "132°E",
+          "xMm": 287.979,
+          "topMm": 1,
+          "sizeMm": 2.6,
+          "font": "mono",
+          "align": "center",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "观测记录",
+          "xMm": -40,
+          "topMm": 11.6,
+          "sizeMm": 4.6,
+          "font": "serif",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "记下潮位、流速与风向。",
+          "xMm": -11,
+          "topMm": 11.6,
+          "sizeMm": 3.2,
+          "font": "sans",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "沿岸巡测 · 东海站",
+          "xMm": -11,
+          "topMm": 16.1,
+          "sizeMm": 2.9,
+          "font": "sans",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "使用说明",
+          "xMm": -40,
+          "topMm": 22.1,
+          "sizeMm": 4.6,
+          "font": "serif",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "使用后冲洗并阴干。",
+          "xMm": -11,
+          "topMm": 22.1,
+          "sizeMm": 3.2,
+          "font": "sans",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "瓶身请避开直接热源。",
+          "xMm": -11,
+          "topMm": 26.4,
+          "sizeMm": 2.9,
+          "font": "sans",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "FIELD",
+          "xMm": -40,
+          "topMm": 32.2,
+          "sizeMm": 4.1,
+          "font": "bold",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "NOTES",
+          "xMm": -40,
+          "topMm": 36.5,
+          "sizeMm": 4.1,
+          "font": "bold",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "Record tide and current.",
+          "xMm": -11,
+          "topMm": 32.4,
+          "sizeMm": 3.0,
+          "font": "sans",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "Coastal survey / East China Sea",
+          "xMm": -11,
+          "topMm": 37.0,
+          "sizeMm": 2.65,
+          "font": "sans",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "TA-01",
+          "xMm": -40,
+          "topMm": 44.4,
+          "sizeMm": 4.2,
+          "font": "mono",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "→",
+          "xMm": 34,
+          "topMm": 43.1,
+          "sizeMm": 6,
+          "font": "bold",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "COASTAL INDEX",
+          "xMm": 64,
+          "topMm": 17.4,
+          "sizeMm": 4.2,
+          "font": "mono",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "E 122° · N 31°",
+          "xMm": 64,
+          "topMm": 25.3,
+          "sizeMm": 3.1,
+          "font": "mono",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "潮位  /  流向  /  海温",
+          "xMm": 64,
+          "topMm": 32.2,
+          "sizeMm": 3.0,
+          "font": "sans",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "STATION  01",
+          "xMm": 225,
+          "topMm": 17.4,
+          "sizeMm": 4.1,
+          "font": "mono",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "航线记录",
+          "xMm": 225,
+          "topMm": 25.2,
+          "sizeMm": 4.2,
+          "font": "serif",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        },
+        {
+          "text": "LOG  NO.  001",
+          "xMm": 225,
+          "topMm": 33,
+          "sizeMm": 3.0,
+          "font": "mono",
+          "align": "left",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        }
+      ],
+      "protectMm": [
+        [
+          115,
+          198
+        ],
+        [
+          271.1592653589793,
+          43
+        ]
+      ]
+    },
+    {
+      "name": "Window number",
+      "mode": "cylinder",
+      "part": "Bottle",
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "front": [
+        0,
+        0,
+        1
+      ],
+      "originMm": [
+        0,
+        0,
+        0
+      ],
+      "radiusMm": 50,
+      "bottomMm": -113,
+      "heightMm": 65,
+      "inkRoughness": 0.6,
+      "fill": "#265F5F",
+      "text": [
+        {
+          "text": "01",
+          "xMm": 157.08,
+          "topMm": 23,
+          "sizeMm": 15,
+          "font": "bold",
+          "align": "center",
+          "color": "#F27852",
+          "strokeMm": 0.26
+        },
+        {
+          "text": "I I I I I I I",
+          "xMm": 157.08,
+          "topMm": 40,
+          "sizeMm": 3,
+          "font": "mono",
+          "align": "center",
+          "color": "#F6E5BC",
+          "strokeMm": 0.15
+        }
+      ]
+    }
+  ]
+}

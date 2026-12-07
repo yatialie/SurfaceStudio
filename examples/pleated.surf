@@ -1,0 +1,9 @@
+surface 1
+let sleeve = component(model, 0)
+let facts = topology(sleeve)
+assert facts.annulus
+let wrap = auto_spiral(sleeve, [0,-1,0], [0,0,1], 1)
+assert wrap.status == "ok"
+record spiralPath = route(wrap)
+record sleeveUV = chart(wrap)
+emit wrap

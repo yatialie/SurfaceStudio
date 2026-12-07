@@ -1,0 +1,16 @@
+surface 1
+# A reference region on the public Samba Dancing FBX in its imported rest geometry.
+# Anatomical direction and region are supplied. Bone and part names never enter the query.
+let axis = [1,0,0]
+let span = extent(model, axis)
+let radius = (span[1] - span[0]) / 2
+let mid = span[0] + radius
+let candidates = components(band(model, axis, mid + radius * 0.54, mid + radius * 0.62))
+assert count(candidates) == 1
+let arm = candidates[0]
+assert topology(arm).annulus
+let winding = auto_spiral(arm, axis, [0,0,1], 1)
+assert winding.status == "ok"
+record armPath = route(winding)
+record armChart = chart(winding)
+emit winding

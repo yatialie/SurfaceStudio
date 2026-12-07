@@ -1,0 +1,226 @@
+{
+  "name": "教室墙面",
+  "resolution": 2048,
+  "samples": {
+    "抹灰墙面": "material-samples/抹灰墙面.surfsample",
+    "浅绿墙裙": "material-samples/浅绿墙裙.surfsample",
+    "踢脚线漆面": "material-samples/踢脚线漆面.surfsample",
+    "细抹灰扫描": "material-samples/细抹灰扫描.surfsample"
+  },
+  "bindings": [
+    {
+      "region": "前墙",
+      "u_axis": [
+        1,
+        0,
+        0
+      ],
+      "v_axis": [
+        0,
+        1,
+        0
+      ],
+      "sample": "抹灰墙面",
+      "wear_mode": "none"
+    },
+    {
+      "region": "前墙",
+      "u_axis": [
+        1,
+        0,
+        0
+      ],
+      "v_axis": [
+        0,
+        1,
+        0
+      ],
+      "sample": "浅绿墙裙",
+      "height_band_mm": [
+        0,
+        1260
+      ],
+      "wear_positions": [
+        [
+          0.08,
+          0.12
+        ],
+        [
+          0.91,
+          0.34
+        ]
+      ],
+      "seed": 14
+    },
+    {
+      "region": "前墙",
+      "u_axis": [
+        1,
+        0,
+        0
+      ],
+      "v_axis": [
+        0,
+        1,
+        0
+      ],
+      "sample": "踢脚线漆面",
+      "height_band_mm": [
+        0,
+        95
+      ],
+      "wear_mode": "none"
+    },
+    {
+      "region": "前墙",
+      "u_axis": [
+        1,
+        0,
+        0
+      ],
+      "v_axis": [
+        0,
+        1,
+        0
+      ],
+      "sample": "细抹灰扫描",
+      "mode": "detail",
+      "height_band_mm": [
+        1260,
+        3550
+      ],
+      "strength": 0.38,
+      "wear_mode": "none"
+    },
+    {
+      "region": "前墙",
+      "u_axis": [
+        1,
+        0,
+        0
+      ],
+      "v_axis": [
+        0,
+        1,
+        0
+      ],
+      "sample": "细抹灰扫描",
+      "mode": "detail",
+      "height_band_mm": [
+        95,
+        1260
+      ],
+      "strength": 0.16,
+      "wear_mode": "none"
+    },
+    {
+      "region": "窗墙",
+      "u_axis": [
+        0,
+        0,
+        1
+      ],
+      "v_axis": [
+        0,
+        1,
+        0
+      ],
+      "sample": "抹灰墙面",
+      "wear_mode": "none"
+    },
+    {
+      "region": "窗墙",
+      "u_axis": [
+        0,
+        0,
+        1
+      ],
+      "v_axis": [
+        0,
+        1,
+        0
+      ],
+      "sample": "浅绿墙裙",
+      "height_band_mm": [
+        0,
+        1260
+      ],
+      "wear_positions": [
+        [
+          0.2,
+          0.66
+        ],
+        [
+          0.54,
+          0.5
+        ],
+        [
+          0.82,
+          0.25
+        ]
+      ],
+      "seed": 14
+    },
+    {
+      "region": "窗墙",
+      "u_axis": [
+        0,
+        0,
+        1
+      ],
+      "v_axis": [
+        0,
+        1,
+        0
+      ],
+      "sample": "踢脚线漆面",
+      "height_band_mm": [
+        0,
+        95
+      ],
+      "wear_mode": "none"
+    },
+    {
+      "region": "窗墙",
+      "u_axis": [
+        0,
+        0,
+        1
+      ],
+      "v_axis": [
+        0,
+        1,
+        0
+      ],
+      "sample": "细抹灰扫描",
+      "mode": "detail",
+      "height_band_mm": [
+        1260,
+        3550
+      ],
+      "strength": 0.38,
+      "wear_mode": "none"
+    },
+    {
+      "region": "窗墙",
+      "u_axis": [
+        0,
+        0,
+        1
+      ],
+      "v_axis": [
+        0,
+        1,
+        0
+      ],
+      "sample": "细抹灰扫描",
+      "mode": "detail",
+      "height_band_mm": [
+        95,
+        1260
+      ],
+      "strength": 0.16,
+      "wear_mode": "none"
+    }
+  ]
+}

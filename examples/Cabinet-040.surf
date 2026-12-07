@@ -1,0 +1,33 @@
+surface 3
+# Vladoffsky · Drawers cabinet. Anonymous input, dimensions in mm.
+# Replays the semantic selections, the surface contact, the texel budget and the actual model-authored artwork.
+record assembly_index = assembly_index(model)
+record "上中层间横撑" = label_region(part_region(model, "component", [9]), "crossbar", "宽约 570 mm、截面约 15 × 10 mm 的横向实心矩形条，位于上、中两块前板的接缝后。")
+record "上层抽屉前板" = label_region(part_region(model, "component", [1]), "drawer", "横宽 590 mm、高 169.77 mm、前后厚 10 mm；Y=674.98–844.75 mm。前脸有一组外伸拉手，面板后没有同层的抽屉侧壁或底板。")
+record "上层黄铜拉手" = node_parent(label_region(part_region(model, "component", [5,10,16]), "handle", "约 240 mm 横杆与 X≈±80 mm 的两根支脚同在 Y≈805 mm；两脚从横杆伸到上层前板。"), "上层抽屉前板")
+record "上沿横撑" = label_region(part_region(model, "component", [17]), "crossbar", "宽约 570 mm、截面约 15 × 10 mm 的横向实心矩形条，位于最上层前板背后上沿。")
+record "下层抽屉前板" = label_region(part_region(model, "component", [2]), "drawer", "单块连续面板宽 590 mm、高 349.77 mm、前后厚 10 mm；Y=135.00–484.76 mm，只有一组拉手。没有同层的抽屉侧壁或底板。")
+record "下层黄铜拉手" = node_parent(label_region(part_region(model, "component", [14,20,21]), "handle", "约 240 mm 横杆与 X≈±80 mm 的两根支脚同在 Y≈445 mm；两脚从横杆伸到下层前板。"), "下层抽屉前板")
+record "中下层间横撑" = label_region(part_region(model, "component", [22]), "crossbar", "宽约 570 mm、截面约 15 × 10 mm 的横向实心矩形条，位于中、下两块前板的接缝后。")
+record "中层抽屉前板" = label_region(part_region(model, "component", [8]), "drawer", "横宽 590 mm、高 169.77 mm、前后厚 10 mm；Y=494.98–664.76 mm。前脸有一组外伸拉手，面板后没有同层的抽屉侧壁或底板。")
+record "中层黄铜拉手" = node_parent(label_region(part_region(model, "component", [4,12,15]), "handle", "约 240 mm 横杆与 X≈±80 mm 的两根支脚同在 Y≈625 mm；两脚从横杆伸到中层前板。"), "中层抽屉前板")
+record "主台面" = label_region(part_region(model, "component", [0,13]), "tabletop", "最高的宽水平面在 Y=884.77 mm、横跨 X=-300 至 +300 mm。主体前界 Z=274.66 mm 与同高同宽的独立圆角前唇相接，前唇外缘达 Z=293.76 mm，二者构成置物台面。")
+record "柜体右侧板" = label_region(part_region(model, "component", [7]), "case_side", "右侧封板厚约 15 mm，高约 720 mm，沿柜体前后方向延展约 550 mm。")
+record "柜体左侧板" = label_region(part_region(model, "component", [18]), "case_side", "左侧封板厚约 15 mm，高约 720 mm，沿柜体前后方向延展约 550 mm。")
+record "柜体底座" = label_region(part_region(model, "component", [3,11]), "plinth", "柜体下方 Y=0–135 mm 的全宽基座；独立平面 11 与基座前面重合，归于同一实例。")
+record "柜体背板" = label_region(part_region(model, "component", [19]), "case_back", "后侧约 10 mm 厚的矩形板连贯覆盖柜内后部。")
+record "柜内置物底板" = label_region(part_region(model, "component", [6]), "shelf", "柜内最低的水平承托面约 570 × 540 mm，板厚约 10 mm；上表面 Y=145.00 mm，与柜体两侧及背板相接。")
+
+let layers = [["主台面","wood",[1,0,0]],["柜内置物底板","wood",[1,0,0]],["上层抽屉前板","wood",[1,0,0]],["中层抽屉前板","wood",[1,0,0]],["下层抽屉前板","wood",[1,0,0]],["柜体底座","wood",[1,0,0]],["上沿横撑","wood",[1,0,0]],["上中层间横撑","wood",[1,0,0]],["中下层间横撑","wood",[1,0,0]],["柜体左侧板","wood",[0,1,0]],["柜体右侧板","wood",[0,1,0]],["柜体背板","wood",[0,1,0]],["上层黄铜拉手","brass"],["中层黄铜拉手","brass"],["下层黄铜拉手","brass"]]
+record "基础图集" = intrinsic_atlas(model, 2048, 8)
+record "基础材质" = bake_base("基础图集", layers, ["#73503B","#C59A52"], 0.43, [0,1,0], [0,0,1], model)
+
+record "主台面右侧金纹路径" = contact_course(model, saved("主台面"), [0,1,0], [0,0,1], 0.9, 8, 120, 8)
+let sampling = sampling_request(saved("主台面右侧金纹路径"), 1024, 1, 3)
+record "整柜4K UV" = sampled_atlas(model, 4096, 12, sampling, 2)
+let stroke0 = [[[0,0.5],[0.14,0.5],[0.23,0.52],[0.32,0.56],[0.42,0.57],[0.5,0.5],[0.58,0.43],[0.68,0.44],[0.77,0.48],[0.86,0.5],[1,0.5]],"#FFF2BE",0.21,false]
+let stroke1 = [[[0.14,0.52],[0.16,0.39],[0.2,0.25],[0.26,0.16],[0.33,0.14],[0.41,0.19],[0.46,0.29],[0.43,0.4],[0.37,0.49],[0.28,0.54],[0.2,0.55]],"#FFF2BE",0.03,true]
+let stroke2 = [[[0.54,0.71],[0.57,0.6],[0.63,0.51],[0.72,0.46],[0.8,0.45],[0.86,0.48],[0.84,0.61],[0.8,0.75],[0.74,0.84],[0.67,0.86],[0.59,0.81]],"#FFF2BE",0.03,true]
+let motif = pen_brush(512, 512, [stroke0, stroke1, stroke2])
+record "胡桃木与黄铜收纳柜" = decorate_base("整柜4K UV", "主台面右侧金纹路径", "主台面", "基础材质", motif, "#E9C16D", 12, model)
+emit saved("整柜4K UV").sampling

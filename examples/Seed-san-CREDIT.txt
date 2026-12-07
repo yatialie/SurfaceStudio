@@ -1,0 +1,10 @@
+Seed-san model by VirtualCast, Inc.
+Copyright VirtualCast, Inc. Licensed under VRM Public License 1.0.
+License: https://vrm.dev/licenses/1.0/
+Source: https://github.com/vrm-c/vrm-specification/tree/94e82dd346fa6cf0337c4421728640e5252dd38e/samples/Seed-san
+Source git blob: ff4223f9b42c8f22be35dcf23abe477d93101300
+
+Agent-Seed-san-021.surfasset is a modified static demonstration: original avatar attributes and rig
+removed, indices anonymized, coordinate frame changed, and a silver-dragon surface painting added.
+Original metadata grants everyone avatar permission, corporate commercial usage, modification
+and redistribution. Original credit is required. Source metadata and the linked license define the terms.

@@ -1,0 +1,7 @@
+表面工坊 0.11.0 材质样本
+
+抹灰墙面、浅绿墙裙、旧清漆木板和水磨石取自本项目生成的教室概念图。灰蓝漆钢取自课桌道具概念图。踢脚线漆面从墙裙样本派生。物理宽高按教室设计估算；样本文件保留原图区域、有效像素、标记和可编辑参数。
+
+细抹灰扫描使用 ambientCG 的 Painted Plaster 017 摄影测量材质，包含颜色、粗糙度和法线。此样板将整幅铺设宽度设为 600 mm。发布许可为 CC0。
+https://ambientcg.com/view?id=PaintedPlaster017
+https://docs.ambientcg.com/license/
